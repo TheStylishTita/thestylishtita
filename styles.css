@@ -1,0 +1,341 @@
+:root {
+  --font-body: "Quicksand", sans-serif;
+  --font-heading: "Playfair Display", serif;
+  --pink: #ffb6c1;
+  --hotpink: #ff6f91;
+  --cream: #fff6f8;
+  --dark: #333;
+  --max-w: 1100px;
+
+.main-header {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #ff69b4;
+}
+
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--cream);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+/* 🌸 Header - Centered and Stylish */
+.site-header {
+  background: linear-gradient(135deg, #ffc1d6, #ff8fc1);
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 4px solid #ff69b4;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 12px rgba(255, 105, 180, 0.2);
+
+  /* 🪄 Add these lines */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+
+}
+
+/* 💖 Brand Title */
+/* 💖 Brand Title with Sparkle Animation */
+@keyframes shimmer {
+  0% { background-position: -200px 0; }
+  100% { background-position: 200px 0; }
+}
+
+.main-header {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.8rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #b19cd9 0%, #c8a2c8 50%, #b19cd9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  margin: 0;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+@keyframes lilacShimmer {
+  0% { text-shadow: 0 0 6px rgba(170, 100, 255, 0.6); }
+  50% { text-shadow: 0 0 12px rgba(255, 255, 255, 0.8); }
+  100% { text-shadow: 0 0 6px rgba(170, 100, 255, 0.6); }
+}
+
+.main-header.shimmer {
+  animation: lilacShimmer 3s ease-in-out infinite;
+}
+
+
+
+  /* ✨ Sparkle Gradient Effect */
+  background: linear-gradient(90deg, #ff69b4, #ffb6c1, #ff69b4);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 3s infinite linear;
+
+}
+
+/* 🌈 Navigation Styling */
+.main-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: inline-flex;
+  gap: 1rem;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: white;
+  background-color: #ff69b4;
+  padding: 0.6rem 1.2rem;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.main-nav a:hover {
+  background-color: #ff1493;
+  transform: scale(1.05);
+
+}
+
+/* Remove any old float rule that may conflict */
+.nav, .nav { float: none !important; }
+
+.container {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.logo {
+  font-family: var(--font-heading);
+  color: var(--dark);
+  font-size: 1.6rem;
+}
+
+.nav {
+  float: right;
+  margin-top: 0.25rem;
+}
+
+.nav a {
+  text-decoration: none;
+  color: var(--dark);
+  margin-left: 1rem;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: var(--hotpink);
+}
+
+.hero {
+  background: linear-gradient(135deg, #ffd6e0, #fff);
+  text-align: center;
+  padding: 6rem 1rem;
+}
+
+.hero h2 {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  color: var(--dark);
+}
+
+.hero h2 span {
+  color: var(--hotpink);
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin: 1rem auto 2rem;
+  max-width: 600px;
+}
+
+.btn {
+  background: var(--hotpink);
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.btn:hover {
+  background: var(--pink);
+  transform: scale(1.05);
+}
+
+.products h3 {
+  text-align: center;
+  font-family: var(--font-heading);
+  color: var(--hotpink);
+  font-size: 2rem;
+  margin: 3rem 0 2rem;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(255, 105, 180, 0.3); /* Adds a pink glow */
+  transition: all 0.3s ease;
+}
+
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+
+}
+
+.btn-outline {
+  display: inline-block;
+  border: 2px solid var(--hotpink);
+  color: var(--hotpink);
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* 💫 Soft Glow & Lift on Hover */
+.btn-outline:hover {
+  background: var(--hotpink);
+  color: #fff;
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.5);
+  transform: translateY(-2px);
+}
+}
+
+.about {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: #fff;
+  border-radius: 20px;
+  margin: 3rem auto;
+  max-width: 900px;
+}
+
+.contact {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.contact a {
+  color: var(--hotpink);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+.social-links a {
+  margin: 0 0.5rem;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 1rem 0;
+  background: var(--pink);
+  color: var(--dark);
+  font-weight: 500;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 700px) {
+  .nav {
+    float: none;
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+  .nav a {
+    margin: 0 0.5rem;
+  }
+  .hero h2 {
+    font-size: 2rem;
+  }
+}
+
+/* 🌸 Header Styles */
+header {
+  background: linear-gradient(135deg, #ffe1f0, #ffb6c1);
+  text-align: center;
+  padding: 2rem 1rem;
+  box-shadow: 0 2px 10px rgba(255, 105, 180, 0.2);
+  border-bottom: 3px solid #ff69b4;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #ff1493;
+  margin-bottom: 1rem;
+  font-family: "Poppins", sans-serif;
+  letter-spacing: 1px;
+}
+
+/* 💅 Navigation Styling */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  background-color: #ff69b4;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #ff1493;
+  transform: scale(1.05);
+}
+

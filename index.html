@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Stylish Tita</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="site-header">
+ <h1 class="main-header shimmer">💖 The Stylish Tita</h1>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Shop</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h2>Style That Speaks <span>YOU</span></h2>
+      <p>Trendy, classy, and a little bit sassy — just like every Tita should be!</p>
+      <a href="#shop" class="btn">🛍️ Shop the Looks</a>
+    </div>
+  </section>
+
+  <section id="shop" class="products container">
+    <h3>✨ Tita's Collections</h3>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://source.unsplash.com/400x400/?dress,fashion" alt="Dress">
+        <h4>Pink Ruffle Dress</h4>
+        <p>$45.00</p>
+        <a href="#" class="btn-outline">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <img src="https://source.unsplash.com/400x400/?bag,handbag" alt="Bag">
+        <h4>Classy Leather Bag</h4>
+        <p>$59.00</p>
+        <a href="#" class="btn-outline">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <img src="https://source.unsplash.com/400x400/?heels,shoes" alt="Heels">
+        <h4>Gold Statement Heels</h4>
+        <p>$49.00</p>
+        <a href="#" class="btn-outline">Add to Cart</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about container">
+    <h3>💁 About The Stylish Tita</h3>
+    <p>Hey, gorgeous! We’re here to make fashion fun again. At <strong>The Stylish Tita</strong>, we curate clothing and accessories that celebrate femininity, confidence, and timeless flair.</p>
+  </section>
+
+  <section id="contact" class="contact container">
+    <h3>📬 Let’s Connect!</h3>
+    <p>Email: <a href="mailto:hello@thestylishtita.com">hello@thestylishtita.com</a></p>
+    <div class="social-links">
+      <a href="#">💅 Instagram</a>
+      <a href="#">🎀 Facebook</a>
+      <a href="#">💃 TikTok</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> The Stylish Tita 💕 | Slaying Since 2025</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
